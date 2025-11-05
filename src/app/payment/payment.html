@@ -1,0 +1,9 @@
+<div class="payment-container">
+  <h2>💳 Secure Payment</h2>
+
+  <button (click)="pay()" [disabled]="loading">
+    {{ loading ? 'Processing...' : 'Pay ₹100' }}
+  </button>
+
+  <p class="status" *ngIf="status">{{ status }}</p>
+</div>
